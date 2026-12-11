@@ -1,8 +1,5 @@
 # ecl-lab
 
-<p><img src="assets/funding/MICIU_AEI.png" alt="Logos of the Ministerio de Ciencia, Innovación y Universidades and of the Agencia Estatal de Investigación" width="420"><br>
-<sub>Grant RED2022-134120-T funded by MICIU/AEI/10.13039/501100011033.</sub></p>
-
 Electrochemiluminescence (ECL) calibration from phone RAW images, with a Streamlit interface.
 You photograph the electrode during ECL for a blank and a series of standards, and ecl-lab
 gives you the signal of every frame in digital numbers (DN) above black, the calibration line
@@ -94,15 +91,6 @@ The tests against real data run only where the paper's images are available: set
 their folder (and `ECL_REF_CSV` to the reference table of an independent analysis); otherwise
 they are skipped.
 
-## Funding
-
-Grant RED2022-134120-T funded by MICIU/AEI/10.13039/501100011033.
-
-The work behind ecl-lab and its paper was also funded by the Euroregion New
-Aquitaine–Euskadi–Navarre through the ECLiCare and ECLiCare2 project grants, and by the ECLectic
-project, which received funding from the European Union's Horizon Europe MSCA Doctoral Network
-programme under Grant Agreement 101119951.
-
 ## Use of AI
 
 ecl-lab was designed by F. Javier del Campo and programmed using Claude Code (Anthropic).
@@ -113,3 +101,13 @@ users.
 
 Apache 2.0, without warranty. Fonts and logos are not covered by it: see
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+## Funding
+
+<p><img src="assets/funding/MICIU_AEI.png" alt="Logos of the Ministerio de Ciencia, Innovación y Universidades and of the Agencia Estatal de Investigación" width="420"><br>
+<sub>Grant RED2022-134120-T funded by MICIU/AEI/10.13039/501100011033.</sub></p>
+
+The work behind ecl-lab and its paper was also funded by the Euroregion New
+Aquitaine–Euskadi–Navarre through the ECLiCare and ECLiCare2 project grants, and by the ECLectic
+project, which received funding from the European Union's Horizon Europe MSCA Doctoral Network
+programme under Grant Agreement 101119951.
