@@ -6,7 +6,7 @@ fits net signal against concentration; gives detection limits from the blanks an
 level against them. Companion to image-lab (absorbance) and reflect-lab (reflectance).
 """
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 # The method's citation (verified against Crossref, 11 Dec 2026).
 PAPER = (

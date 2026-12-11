@@ -44,7 +44,7 @@ and, for the software itself:
   author  = {del Campo, F. Javier},
   title   = {ecl-lab: electrochemiluminescence calibration from phone RAW images},
   year    = {2026},
-  version = {1.0},
+  version = {1.0.1},
   url     = {https://github.com/fjcamp0/ecl-lab},
   license = {Apache-2.0}
 }

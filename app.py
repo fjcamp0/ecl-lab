@@ -39,7 +39,11 @@ st.markdown(
 )
 
 BLUE, ORANGE, GREY = "#0D52A0", "#FABA63", "#747373"
-CH_COLOURS = {"R": "#C0281E", "G": "#2E8540", "B": "#2A5AA8"}  # channel colours of the author's figures
+CH_COLOURS = {
+    "R": "#C0281E",
+    "G": "#2E8540",
+    "B": "#2A5AA8",
+}  # channel colours of the author's figures
 TALLY_COLOURS = ["#2E2E2E", "#747373", "#C4C4C4", "#7FCFF0", "#009CDE"]
 
 

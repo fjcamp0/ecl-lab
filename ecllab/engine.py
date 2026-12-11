@@ -16,7 +16,7 @@ import io
 import json
 import platform
 import zipfile
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import numpy as np
@@ -231,7 +231,7 @@ def provenance() -> dict:
         "rawpy": rawpy.__version__,
         "numpy": np.__version__,
         "pandas": pd.__version__,
-        "run_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "run_utc": datetime.now(UTC).isoformat(timespec="seconds"),
     }
 
 
