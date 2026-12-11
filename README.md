@@ -91,6 +91,13 @@ The tests against real data run only where the paper's images are available: set
 their folder (and `ECL_REF_CSV` to the reference table of an independent analysis); otherwise
 they are skipped.
 
+## Funding
+
+The work behind ecl-lab and its paper was funded by the Euroregion New Aquitaine–Euskadi–Navarre
+through the ECLiCare and ECLiCare2 project grants; by the ECLectic project, which received
+funding from the European Union's Horizon Europe MSCA Doctoral Network programme under Grant
+Agreement 101119951; and by the Spanish Ministry of Science and Innovation through programme RED2022-134120-T.
+
 ## Use of AI
 
 ecl-lab was designed by F. Javier del Campo and programmed using Claude Code (Anthropic).
