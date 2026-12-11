@@ -10,3 +10,10 @@
   under its own licence; `uv.lock` lists the exact versions.
 - The launchers, the Streamlit configuration and the visual style follow the author's own
   image-lab and reflect-lab.
+
+## Funding logos
+
+The logo strips in `assets/funding/` (Ministerio de Ciencia, Innovación y Universidades, European
+Union, Agencia Estatal de Investigación) come from the Agencia Estatal de Investigación and acknowledge
+funding as its publicity rules require. They are the property of their owners and are **not** covered
+by this repository's licence; see `assets/funding/README.md`.
