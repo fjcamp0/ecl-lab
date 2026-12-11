@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use ecl-lab, please cite the paper below."
+title: "ecl-lab: electrochemiluminescence calibration from phone RAW images"
+version: "1.0"
+license: Apache-2.0
+repository-code: "https://github.com/fjcamp0/ecl-lab"
+date-released: "2026-12-11"
+authors:
+  - family-names: "del Campo"
+    given-names: "F. Javier"
+    affiliation: "BCMaterials"
+preferred-citation:
+  type: article
+  title: "Nanomolar electrochemiluminescence via smartphone: Image encoding matters"
+  journal: "Biosensors and Bioelectronics"
+  volume: 309
+  start: 118823
+  year: 2026
+  month: 10
+  doi: "10.1016/j.bios.2026.118823"
+  authors:
+    - {family-names: "Gajjala", given-names: "Rajendra Kumar Reddy"}
+    - {family-names: "Díaz", given-names: "Mikel"}
+    - {family-names: "Lopez-Iturri", given-names: "Peio"}
+    - {family-names: "Picallo", given-names: "Imanol"}
+    - {family-names: "D'Arrigo", given-names: "Elisa"}
+    - {family-names: "Rodríguez-Muiña", given-names: "Stephania"}
+    - {family-names: "Eguizabal", given-names: "Cristina"}
+    - {family-names: "Sojic", given-names: "Neso"}
+    - {family-names: "Falcone", given-names: "Francisco"}
+    - {family-names: "del Campo", given-names: "Francisco Javier"}
