@@ -1,5 +1,7 @@
 # ecl-lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25124556.svg)](https://doi.org/10.5281/zenodo.25124556)
+
 Electrochemiluminescence (ECL) calibration from phone RAW images, with a Streamlit interface.
 You photograph the electrode during ECL for a blank and a series of standards, and ecl-lab
 gives you the signal of every frame in digital numbers (DN) above black, the calibration line
@@ -41,14 +43,18 @@ and, for the software itself:
 
 ```bibtex
 @software{delcampo_ecllab_2026,
-  author  = {del Campo, F. Javier},
-  title   = {ecl-lab: electrochemiluminescence calibration from phone RAW images},
-  year    = {2026},
-  version = {1.0.1},
-  url     = {https://github.com/fjcamp0/ecl-lab},
-  license = {Apache-2.0}
+  author    = {del Campo, Francisco Javier},
+  title     = {ecl-lab: electrochemiluminescence calibration from phone RAW images},
+  year      = {2026},
+  version   = {1.0.2},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25124557},
+  url       = {https://github.com/fjcamp0/ecl-lab},
+  license   = {Apache-2.0}
 }
 ```
+
+The software is archived on Zenodo: https://doi.org/10.5281/zenodo.25124556 (all versions; this DOI always resolves to the latest). Version 1.0.2 is https://doi.org/10.5281/zenodo.25124557.
 
 ## Install and run
 

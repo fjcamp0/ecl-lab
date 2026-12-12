@@ -4,6 +4,11 @@ title: "ecl-lab: electrochemiluminescence calibration from phone RAW images"
 version: "1.0.2"
 license: Apache-2.0
 repository-code: "https://github.com/fjcamp0/ecl-lab"
+doi: "10.5281/zenodo.25124556"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25124557"
+    description: "Version 1.0.2 on Zenodo"
 date-released: "2026-12-12"
 authors:
   - family-names: "del Campo"
