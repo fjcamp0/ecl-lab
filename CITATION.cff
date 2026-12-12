@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use ecl-lab, please cite the paper below."
 title: "ecl-lab: electrochemiluminescence calibration from phone RAW images"
-version: "1.0.1"
+version: "1.0.2"
 license: Apache-2.0
 repository-code: "https://github.com/fjcamp0/ecl-lab"
-date-released: "2026-12-11"
+date-released: "2026-12-12"
 authors:
   - family-names: "del Campo"
     given-names: "Francisco Javier"
